@@ -11,27 +11,27 @@ class Veryfront < Formula
   desc "Zero-config React meta-framework for AI-native applications"
   homepage "https://veryfront.com"
   license "MIT"
-  version "0.1.1297"
+  version "0.1.1298"
 
   on_macos do
     on_arm do
-      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1297/veryfront-macos-arm64"
-      sha256 "f31db2d105ee3c6b1c07cb5894572b0fceb056bcc544bbdc55a875ef0e1cc043"
+      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1298/veryfront-macos-arm64"
+      sha256 "3dcf0376c345371fbf7eb982d920d11262f4bf0c4e4d115910cfa3d26869fe31"
     end
     on_intel do
-      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1297/veryfront-macos-x64"
-      sha256 "423d1c02e316ea1ea0f75e55055b5b7254a723006ee6e0ae3f7d84df1e30ec9a"
+      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1298/veryfront-macos-x64"
+      sha256 "15b78ade88e91c4586edcc692484a23baca735dda23c4fad51e61522ee7b9dbf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1297/veryfront-linux-arm64"
-      sha256 "7a0366e4a09c4ca93424914c5e0431206df1d5d2b40d50ff12e1332c8abd2cf0"
+      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1298/veryfront-linux-arm64"
+      sha256 "d80f69dadc0ebdd464b327ce48d2154d0f3881f58ad9e5d1ffd70452748f85f4"
     end
     on_intel do
-      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1297/veryfront-linux-x64"
-      sha256 "5c9f80d65d5d42b7512e7a3d6f8101e79cb1be11cd62d454f052d1b85e35d251"
+      url "https://github.com/veryfront/veryfront/releases/download/v0.1.1298/veryfront-linux-x64"
+      sha256 "7177e8556796a726391e33bd7157ba445091a33476c56920f867d5c7a91c2293"
     end
   end
 
